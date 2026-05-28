@@ -1,0 +1,26 @@
+# machine-local, never commit
+locals.txt
+AGENTS.local.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Node / VS Code extension
+node_modules/
+*.vsix
+out/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
